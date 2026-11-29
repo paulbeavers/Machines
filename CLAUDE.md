@@ -19,6 +19,25 @@ open build/Machines.app
   can't start without it) and DR `identifier "io.pbcs.Machines"`. Keep both.
 - Commit and push only when asked; Co-Authored-By line at the end of commit messages.
 
+## Release and website
+
+```bash
+./scripts/package.sh       # signed + notarized DMG → build/Machines-<date>-<commit>.dmg
+./scripts/deploy-web.sh    # publish web/ + the DMG to https://machines.pbcs.io (needs `aws login`)
+./scripts/deploy-cdn.sh    # once: certificate, CloudFront, DNS for machines.pbcs.io
+```
+
+- `package.sh` re-signs a copy in `build/package` with the Developer ID, hardened runtime and
+  `Resources/Machines.entitlements`, notarizes and staples the app and then the DMG (notarytool
+  profile `shoji-notary`, shared with ../PhotoOrganizer and ../shoji). Commit before packaging, or
+  the build is stamped "(modified)".
+- Website: `web/` (end users only, no developer content), published to S3
+  `machines-downloads-<account>` behind CloudFront. The three scripts are copies of
+  ../PhotoOrganizer's. `index.html` keeps the `DOWNLOAD-URL` / `DOWNLOAD-SIZE` /
+  `RELEASE-VERSION` placeholders; the deploy script fills them in.
+- The icon is drawn in code (`AppIcon.swift`); after changing it, re-export
+  `web/assets/machines-icon.png` (512 px) and `favicon.png` (64 px) from `--render-icon`.
+
 ## Files (Sources/Machines)
 
 | File | Role |

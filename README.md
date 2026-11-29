@@ -18,6 +18,9 @@ Linux virtual machines and Docker containers for macOS, in one window.
 open build/Machines.app
 ```
 
+Download the signed app from https://machines.pbcs.io, or build it yourself:
+`./scripts/package.sh` makes a signed, notarized DMG when a Developer ID certificate is present.
+
 - VMs keep running when the window is closed; quitting Machines shuts them down cleanly.
 - Consoles, shells and logs open in Terminal, iTerm or kitty (Machines → Settings).
 - VMs and cached images live in `~/Library/Application Support/Machines/VMs`.

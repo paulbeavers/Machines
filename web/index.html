@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Machines — Linux virtual machines and Docker containers for your Mac</title>
+<meta name="description" content="Machines is a native Mac app for Linux virtual machines and Docker containers. Make a Debian, Ubuntu, Fedora, Rocky, Alma or Alpine server in seconds, and manage your containers and images in the same window.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+
+<meta property="og:title" content="Machines — Linux virtual machines and Docker containers for your Mac">
+<meta property="og:description" content="Linux servers that boot in seconds, and your Docker containers and images, in one native Mac window.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/machines-icon.png">
+</head>
+
+<body>
+
+<!-- DOWNLOAD-URL, DOWNLOAD-SIZE and RELEASE-VERSION are filled in when the site is published. -->
+
+<header>
+  <div class="wrap">
+    <img class="mark" src="assets/machines-icon.png" alt="The Machines icon: a rack of three servers with status lights on a blue tile" width="112" height="112">
+    <h1>machines</h1>
+    <p class="tagline">Linux servers and containers, one window</p>
+    <p class="lede">
+      A native Mac app for the servers you develop against. Make a Linux
+      virtual machine in a few clicks and it boots in seconds, already
+      logged in as you, with your SSH keys and its own address. Your Docker
+      containers and images are in the same window: start them, open a shell,
+      follow their logs.
+    </p>
+
+    <div class="get">
+      <a class="btn" href="DOWNLOAD-URL">Download for Mac</a>
+      <p class="meta">
+        <span>RELEASE-VERSION</span><span>macOS 13 or later</span><span>Apple silicon</span><span>DOWNLOAD-SIZE</span>
+      </p>
+    </div>
+
+    <figure class="shot" aria-label="The Machines window: a sidebar with Virtual Machines, Containers and Images, and a table of virtual machines with their operating system, size, status and IP address">
+      <svg viewBox="0 0 800 400" role="img" aria-hidden="true">
+        <defs>
+          <clipPath id="win"><rect x="0" y="0" width="800" height="400" rx="14"/></clipPath>
+        </defs>
+        <g clip-path="url(#win)">
+          <rect x="0" y="0" width="800" height="400" fill="#111a36"/>
+
+          <!-- sidebar -->
+          <rect x="0" y="0" width="170" height="400" fill="#172142"/>
+          <circle cx="20" cy="20" r="5.5" fill="#f0726c"/><circle cx="38" cy="20" r="5.5" fill="#f2c14e"/><circle cx="56" cy="20" r="5.5" fill="#7fd38f"/>
+          <text x="14" y="62" class="ui h">LINUX</text>
+          <rect x="8" y="70" width="154" height="24" rx="6" fill="#2a3560"/>
+          <text x="20" y="86" class="ui sel">▤  Virtual Machines</text>
+          <text x="150" y="86" class="ui d" text-anchor="end">2</text>
+          <text x="14" y="120" class="ui h">DOCKER</text>
+          <text x="20" y="144" class="ui">⬡  Containers</text>
+          <text x="150" y="144" class="ui d" text-anchor="end">3</text>
+          <text x="20" y="170" class="ui">≋  Images</text>
+
+          <!-- toolbar -->
+          <rect x="170" y="0" width="630" height="40" fill="#141d3c"/>
+          <text x="186" y="25" class="ui b" style="font-size:13px">Virtual Machines</text>
+          <text x="640" y="25" class="ui d" style="font-size:14px">▶</text>
+          <rect x="664" y="13" width="18" height="14" rx="3" fill="none" stroke="#7c86ad"/><text x="667" y="24" class="ui d" style="font-size:8px">&gt;_</text>
+          <circle cx="704" cy="20" r="7" fill="none" stroke="#7c86ad"/>
+          <text x="726" y="25" class="ui d" style="font-size:13px">🗑</text>
+          <text x="772" y="26" class="ui d" style="font-size:18px">+</text>
+
+          <!-- table header -->
+          <g class="ui h">
+            <text x="190" y="62">NAME</text><text x="320" y="62">OPERATING SYSTEM</text><text x="470" y="62">CPUS</text>
+            <text x="512" y="62">MEMORY</text><text x="574" y="62">STATUS</text><text x="680" y="62">ADDRESS</text>
+          </g>
+          <line x1="170" y1="70" x2="800" y2="70" stroke="#2a3560"/>
+
+          <!-- rows -->
+          <rect x="178" y="76" width="614" height="28" rx="6" fill="#8fb0ff" fill-opacity=".22"/>
+          <circle cx="194" cy="90" r="4" fill="#7fd38f"/>
+          <text x="204" y="94" class="ui sel">dev-server</text><text x="320" y="94" class="ui">Debian 13 (trixie)</text>
+          <text x="470" y="94" class="ui">4</text><text x="512" y="94" class="ui">8 GB</text>
+          <text x="574" y="94" class="ui">Running · 2h 14m</text><text x="680" y="94" class="ui mono">192.168.64.12</text>
+
+          <rect x="178" y="106" width="614" height="28" rx="6" fill="#ffffff" fill-opacity=".03"/>
+          <circle cx="194" cy="120" r="4" fill="#7fd38f"/>
+          <text x="204" y="124" class="ui">ubuntu</text><text x="320" y="124" class="ui">Ubuntu 26.04 LTS</text>
+          <text x="470" y="124" class="ui">2</text><text x="512" y="124" class="ui">4 GB</text>
+          <text x="574" y="124" class="ui">Running · 12m</text><text x="680" y="124" class="ui mono">192.168.64.15</text>
+
+          <circle cx="194" cy="150" r="4" fill="#3a4675"/>
+          <text x="204" y="154" class="ui">fedora</text><text x="320" y="154" class="ui">Fedora Cloud (latest)</text>
+          <text x="470" y="154" class="ui">2</text><text x="512" y="154" class="ui">2 GB</text>
+          <text x="574" y="154" class="ui d">Stopped</text>
+
+          <rect x="178" y="166" width="614" height="28" rx="6" fill="#ffffff" fill-opacity=".03"/>
+          <circle cx="194" cy="180" r="4" fill="#3a4675"/>
+          <text x="204" y="184" class="ui">alpine</text><text x="320" y="184" class="ui">Alpine Linux (latest)</text>
+          <text x="470" y="184" class="ui">1</text><text x="512" y="184" class="ui">1 GB</text>
+          <text x="574" y="184" class="ui d">Stopped</text>
+
+          <!-- a console window over the corner -->
+          <g transform="translate(420 214)">
+            <rect width="360" height="170" rx="10" fill="#0b1026" stroke="#2a3560"/>
+            <circle cx="16" cy="15" r="4.5" fill="#f0726c"/><circle cx="31" cy="15" r="4.5" fill="#f2c14e"/><circle cx="46" cy="15" r="4.5" fill="#7fd38f"/>
+            <text x="180" y="19" class="ui d c">dev-server — console</text>
+            <g class="ui mono">
+              <text x="14" y="50" class="d">[machines] dev-server console — close this window</text>
+              <text x="14" y="64" class="d">to detach (the VM keeps running)</text>
+              <text x="14" y="88"><tspan class="ok">you@dev-server</tspan>:~$ uname -sr</text>
+              <text x="14" y="104">Linux 6.12.48+deb13-arm64</text>
+              <text x="14" y="128"><tspan class="ok">you@dev-server</tspan>:~$ sudo apt install postgresql</text>
+              <text x="14" y="144" class="d">Reading package lists... Done</text>
+            </g>
+          </g>
+
+          <!-- status bar -->
+          <line x1="170" y1="372" x2="410" y2="372" stroke="#2a3560"/>
+          <text x="186" y="390" class="ui d">4 virtual machines, 2 running</text>
+        </g>
+      </svg>
+    </figure>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Why Machines?</h2>
+    <p>
+      When you build software for Linux servers, a real Linux server to try it
+      on is worth having. Machines gives you one in seconds, on your own Mac,
+      using Apple's own virtualization built into macOS. There's no emulator to
+      install and nothing to configure: pick a distribution, click Create, and
+      you're at a shell prompt.
+    </p>
+    <p>
+      And because most projects also run in Docker, <strong>your containers
+      and images are right next to your virtual machines</strong>, so the
+      whole stack you're working on is in one window.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What's inside</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Linux in seconds</h3>
+        <p>Debian 13 and 12, Ubuntu 26.04, 24.04 and 26.10, Fedora, Rocky Linux 10, AlmaLinux 10 and Alpine. The image downloads once; every new machine after that is ready almost instantly and uses no extra disk until it writes.</p>
+      </div>
+      <div class="card">
+        <h3>Already set up for you</h3>
+        <p>Each machine logs you in with your Mac user name, passwordless sudo and the SSH keys already on your Mac. It gets its own IP address, shown right in the list.</p>
+      </div>
+      <div class="card">
+        <h3>Console and SSH</h3>
+        <p>Open a machine's console in Terminal, iTerm or kitty. It works even before networking is up, follows the window's size, and the machine keeps running when you close it. SSH opens with one click once the machine has an address.</p>
+      </div>
+      <div class="card">
+        <h3>Runs in the background</h3>
+        <p>Close the window and your machines keep running; start and stop them from the Dock. When you quit, Machines shuts each one down cleanly first.</p>
+      </div>
+      <div class="card">
+        <h3>Your containers</h3>
+        <p>Every container with its status, ports, CPU and memory, live. Start, stop, restart and pause; open a shell, follow the logs or read the full log history; open a published port in your browser.</p>
+      </div>
+      <div class="card">
+        <h3>Compose projects</h3>
+        <p>Containers started with docker compose are grouped by project, so a multi-service app reads as one thing.</p>
+      </div>
+      <div class="card">
+        <h3>Images</h3>
+        <p>See which images are in use and how much space they take. Pull new ones, run one in a terminal, remove the ones you're done with, or clear out every untagged image at once.</p>
+      </div>
+      <div class="card">
+        <h3>Works with your Docker</h3>
+        <p>Docker Desktop, OrbStack, Colima, Podman or Rancher Desktop: Machines finds the one you use and connects by itself, even if you start it later.</p>
+      </div>
+      <div class="card">
+        <h3>A real Mac app</h3>
+        <p>Light and dark mode, a toolbar and menus for every command, keyboard shortcuts, right-click menus and Settings, like the other apps on your Mac.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>A few keys to start with</h2>
+    <p>Everything works with the mouse too, and every command is in the menus.</p>
+    <table class="kit">
+      <tr><th>Command N</th><td>New virtual machine</td></tr>
+      <tr><th>Command 1 · 2 · 3</th><td>Virtual Machines, Containers, Images</td></tr>
+      <tr><th>Return</th><td>Open the console, a container's shell, or run an image</td></tr>
+      <tr><th>Command R</th><td>Start or stop</td></tr>
+      <tr><th>Command T</th><td>Open the console or shell</td></tr>
+      <tr><th>Command Shift T</th><td>Open an SSH session</td></tr>
+      <tr><th>Command L</th><td>Follow a container's logs</td></tr>
+      <tr><th>Command Shift N</th><td>Pull an image</td></tr>
+      <tr><th>Command Delete</th><td>Delete or remove</td></tr>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Install</h2>
+    <ol class="steps">
+      <li>
+        <strong>Open the download and drag Machines into Applications.</strong>
+      </li>
+      <li>
+        <strong>Click + to make your first virtual machine.</strong> Pick a
+        distribution and a size; the console opens while it boots for the
+        first time.
+      </li>
+      <li>
+        <strong>For containers, start Docker</strong> (Docker Desktop,
+        OrbStack, Colima or Podman). Machines connects to it on its own.
+      </li>
+    </ol>
+    <p>
+      Nothing else is installed. Your virtual machines live in
+      <code>~/Library/Application Support/Machines</code>; deleting one moves
+      it to the Trash.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Get Machines</h2>
+    <p>
+      For Macs with Apple silicon (M1 or newer) running macOS 13 Ventura or
+      later.
+    </p>
+    <div class="get left">
+      <a class="btn" href="DOWNLOAD-URL">Download for Mac</a>
+      <p class="meta">
+        <span>RELEASE-VERSION</span><span>DOWNLOAD-SIZE</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="https://github.com/paulbeavers/Machines">Machines on GitHub</a>
+      <a href="https://github.com/paulbeavers/Machines/blob/main/LICENSE">MIT license</a>
+      <a href="https://photoorganizer.pbcs.io">Photo Organizer</a>
+    </div>
+    <p style="margin:0">
+      Machines is free and open source. It is an independent project and is not affiliated with Apple or Docker.
+    </p>
+  </div>
+</footer>
+</body>
+</html>
